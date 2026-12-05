@@ -1,99 +1,153 @@
 {
-  "generated_at": "2026-12-04T10:34:55.946309+06:00",
-  "total_scraped": 69,
+  "generated_at": "2026-12-05T17:53:19.020624+06:00",
+  "total_scraped": 81,
   "total_matched": 23,
   "jobs": [
     {
-      "id": "weworkremotely_da3f779c5931",
-      "title": "QA Analyst, Keeper App (Backend & Platform)",
-      "company": "Keeper Security",
-      "location": "Worldwide",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-keeper-app-backend-platform",
-      "description": "Headquarters: Remote, US Keeper Security is hiring a talented QA Analyst to join our Keeper App team and focus on testing the backend systems that power Keeper’s enterprise applications, including EPM, Vault and Admin Console. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA or Chicago, IL metro areas. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages and sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and play a critical role in ensuring the quality, scalability and security of Keeper’s core backend platform. About Keeper Keeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organizations and millions of people in over 150 countries. Keeper is a pioneer of zero-knowledge and zero-trust security built for any IT environment. Its core offering, KeeperPAM®, is an AI-enabled, cloud-native platform that protects all users, devices and infrastructure from cyber attacks. Recognized for its innovation in the Gartner Magic Quadrant for Privileged Access Management (PAM), Keeper secures passwords and passkeys, infrastructure secrets, remote connections and endpoints with role-based enforcement policies, least privilege and just-in-time access. Learn why Keeper is trusted by leading organizations to defend against modern adversaries at KeeperSecurity.com. About the Role As a QA Analyst on the Keeper App team, you will focus on backend quality assurance by designing and executing tests for APIs, services and databases that support Keeper’s enterprise products. You will validate data integrity, test RESTful APIs and ensure backend services perform reliably across distributed cloud environments. The ideal candidate has strong SQL skills, hands-on API testing experience and familiarity with cloud-based backend systems, microservices and modern software delivery practices. Responsibilities Design, document and execute test cases for Keeper backend services and RESTful APIs Validate MySQL queries, schema changes and data integrity across backend workflows Perform functional, regression and integration testing on backend components supporting EPM, Vault and Admin Console Use tools such as Postman, REST Assured or similar platforms to validate API behavior and support automated API testing Test system performance, scalability, reliability and fault tolerance across distributed cloud environments Collaborate closely with backend engineers, Product and other QA professionals to identify, troubleshoot and resolve defects Track and manage defects in Jira, maintain QA documentation in Confluence and report test execution through TestRail Contribute automated backend and API test coverage to continuous integration and release workflows Validate security-sensitive functionality and ensure testing supports Keeper’s quality and compliance requirements Use AI-assisted tools such as Claude, ChatGPT or similar platforms to support test design, defect analysis, troubleshooting and documentation Requirements 3+ years of QA or software testing experience with a strong focus on backend and API testing Strong SQL skills, including writing queries and validating relational data Hands-on experience with API testing tools such as Postman, REST Assured, SoapUI or similar technologies Familiarity with automation frameworks for backend and service-level testing Experience testing distributed, cloud-hosted systems, with AWS experience preferred Strong understanding of backend services, APIs, databases and client-server application architecture Strong problem-solving and troubleshooting skills, including the ability to isolate backend service and data issues Experience working with Jira, TestRail, Confluence or similar QA and defect management tools Strong written and verbal communication skills and ability to work effectively in an Agile development environment Ability and willingness to use AI-assisted tools effectively to improve testing, troubleshooting, analysis and documentation Bachelor’s degree in Computer Science, Engineering or a related field, or equivalent practical experience Due to this role’s involvement in GovCloud environments, qualified candidates must be a U.S. Person, defined as a U.S. citizen or lawful permanent resident Preferred Qualifications Familiarity with Java-based backend systems and microservices architecture Experience with Docker, Kubernetes and CI/CD pipelines Experience with performance testing tools such as JMeter, Locust or similar platforms Understanding of secure software testing practices, encryption and identity protocols such as SAML or SCIM Experience testing cybersecurity, identity or other security-sensitive enterprise applications Benefits Medical, Dental & Vision (inclusive of domestic partnerships) Employer Paid Life Insurance & Employee/Spouse/Child",
-      "source": "weworkremotely",
+      "id": "jobicy_18da3a5f5371",
+      "title": "Middle/Senior General QA Engineer (Java)",
+      "company": "Solidgate",
+      "location": "Poland,  Ukraine",
+      "url": "https://jobicy.com/jobs/166918-middle-senior-general-qa-engineer-java",
+      "description": "Our Mission and Vision At Solidgate , our mission is clear: to empower outstanding entrepreneurs to build exceptional internet companies. We exist to fuel the builders, the ones shaping the digital economy, with the financial infrastructure they deserve. We’re building the #1 payment orchestrator in the world, and the names behind us prove it. Clients include Bolt, Ajax, Nova Post, MEGOGO. Trusted by giants like J.P. Morgan. Ranked #2 in the “Employer of the Year 2026” award by Forbes Ukraine. Our Advantages A backend-driven product with complex logic, sophisticated architecture, and a modern tech stack. Tech stack: Java, TestNG, Selenide, Retrofit, Testomatio. You don’t need to master it from day one. We’ll support your growth into automation. Quality from the first line of code, not as an afterthought. Every engineer owns quality. We’re looking for someone who truly understands the product, not just executes test cases. Testing at scale: We run over 300 individual auto-test suites for each service, generating 200,000+ test results every day. AI-based code review: You’ll write less boilerplate, ship faster, and focus on solving real problems, not fighting with repetitive code. About the Team and Role We’re looking for a Middle+ QA Engineer to join the Integrations team and help ensure the reliability of Solidgate’s payment integrations with global payment providers. Your primary focus will be testing integrations with payment providers, including card payments and alternative payment methods (APMs). You’ll validate payment flows, provider responses, business logic, and error handling to ensure our integrations behave reliably across different scenarios. What you’ll drive Define test coverage scope: Analyze functional requirements, risks, and technical specifications to effectively prioritize and focus efforts on the most critical aspects of the product. Develop meaningful test artifacts: Create clear checklists and test scenarios that ensure coverage of key functional areas and help identify critical defects. Test integrations hands-on: Dig into payment flows, provider behavior and edge cases to catch issues before they reach production. Contribute to test automation: Work alongside the AQA team on automated tests and grow your automation skills over time. Ensure product quality confidence: Provide the team with timely and relevant information on the current product status, enabling the release of new features with a high level of confidence. You’re a great fit if you have 2+ years of experience in QA Deep product understanding: you know how to explore a product, understand its logic and test it effectively OOP fundamentals Proactivity and a high level of ownership Initiative and readiness to improve processes and tooling The Points That Make You Stand Out Background in Fintech, especially in payments, billing, or financial processing 3rd party integrations testing Hands-on experience with test automation (Java, TestNG, Selenide, Retrofit) and Test Management Systems (TMS) Why Solidgate? High-impact role. You’re not inheriting a perfect system — you’re building one. Great product. We’ve built a fintech powerhouse that scales fast. Solidgate isn’t just an orchestration player — it’s the financial infrastructure for modern Internet businesses. From subscriptions to chargeback management, fraud prevention, and indirect tax — we’ve got it covered. We hold financial licenses in key regions and are a direct Visa & Mastercard partner and sub-reseller (top 5 globally). Massive growth opportunity. Solidgate is scaling rapidly — this role will be a career-defining move. Top-tier tech team. Work alongside our driving force — a proven, results-driven engineering team that delivers. 💌 The Extras: 30+ days off, unlimited sick leave, free office meals, health coverage, and Apple gear to keep you productive. Courses, conferences, sports, and wellness benefits — all designed for ideas, focus, and fun. 𝐖𝐞 𝐝𝐫𝐢𝐯𝐞 𝐪𝐮𝐚𝐥𝐢𝐭𝐲 𝐰𝐢𝐭𝐡 𝐚𝐮𝐭𝐨𝐦𝐚𝐭𝐢𝐨𝐧 - 𝐚𝐫𝐞 𝐲𝐨𝐮 𝐢𝐧? 🫂 Know top talent? We’re always on the lookout. Refer someone for our role, and if they get hired, there’s a bonus waiting for you — simple as that.",
+      "source": "jobicy",
       "category": "remote_worldwide",
       "type": "Remote Worldwide",
       "sponsorship": false,
-      "date_posted": "Thu, 03 Dec 2026 18:32:40 +0000",
-      "scraped_at": "2026-12-04T10:02:30.343941",
-      "match_score": 84,
-      "match_reasons": [
-        "Extensive hands-on API testing and automation background matching Postman and REST API validation requirements",
-        "Strong background in functional, regression, integration, and performance testing",
-        "13 years of quality engineering experience covering modern SDLC and CI/CD workflows",
-        "Position listed as Worldwide remote, matching candidate remote requirements"
-      ],
-      "missing_skills": [
-        "MySQL / SQL queries"
-      ],
-      "nice_to_have_present": [
-        "Postman",
-        "REST API Testing",
-        "Performance Testing",
-        "Jira",
-        "GitHub Actions"
-      ],
-      "recommendation": "APPLY",
-      "recommendation_reason": "Candidate's deep experience in API testing, automation, and backend quality assurance aligns well with Keeper Security's backend QA analyst role.",
-      "seniority_match": true,
-      "remote_type": "fully_remote",
-      "job_domain": "software_qa",
-      "domain_confidence": 100,
-      "domain_reason": "Role is dedicated to software quality assurance, specifically backend, API, and platform testing.",
-      "scored_by": "gemini",
-      "bot_apply_status": "skipped_no_ats"
-    },
-    {
-      "id": "weworkremotely_79f3d8b47e4a",
-      "title": "QA Analyst, Console",
-      "company": "Keeper Security",
-      "location": "Worldwide",
-      "url": "https://weworkremotely.com/remote-jobs/keeper-security-qa-analyst-console",
-      "description": "Headquarters: Remote, US Keeper Security is hiring an experienced QA Analyst to join our Console team and help ensure the quality, reliability and usability of Keeper’s enterprise Admin Console applications. This is a 100% remote position, with an opportunity to work a hybrid schedule for candidates based in the El Dorado Hills, CA or Chicago, IL metro areas. Keeper’s cybersecurity software is trusted by millions of people and thousands of organizations globally. Keeper is published in 23 languages and sold in over 150 countries. Join one of the fastest-growing cybersecurity companies and help deliver secure, reliable administrative experiences to enterprise customers worldwide. About Keeper Keeper Security is one of the fastest-growing cybersecurity software companies that protects thousands of organizations and millions of people in over 150 countries. Keeper is a pioneer of zero-knowledge and zero-trust security built for any IT environment. Its core offering, KeeperPAM®, is an AI-enabled, cloud-native platform that protects all users, devices and infrastructure from cyber attacks. Recognized for its innovation in the Gartner Magic Quadrant for Privileged Access Management (PAM), Keeper secures passwords and passkeys, infrastructure secrets, remote connections and endpoints with role-based enforcement policies, least privilege and just-in-time access. Learn why Keeper is trusted by leading organizations to defend against modern adversaries at KeeperSecurity.com. About the Role As a QA Analyst on the Admin Console team, you will test Keeper’s web-based administrative experiences and the backend APIs that support our enterprise solutions. You will work closely with Engineering, Product and other QA professionals to validate new features, identify defects and ensure console functionality remains secure, reliable and intuitive. This role requires strong attention to detail, experience testing enterprise web applications and familiarity with modern web and API testing practices. You will help maintain comprehensive test coverage across frontend functionality, administrative workflows, access controls and backend integrations. Responsibilities Test Keeper’s web-based Admin Console applications for functionality, reliability, usability and regression issues Validate backend APIs that support console functionality using tools such as Postman or similar platforms Create, execute and maintain test cases based on product requirements, technical specifications and user stories Test enterprise administrative workflows including authentication, authorization, permissions and role-based access controls Perform cross-browser testing to ensure consistent behavior across supported desktop browsers Reproduce, document and track defects with clear technical detail and steps to reproduce Maintain test coverage and execution results using tools such as TestRail, Jira and Confluence Collaborate closely with developers, Product and other QA team members to identify issues and validate fixes Participate in requirement reviews, release validation and regression testing activities Identify gaps in test coverage and recommend improvements to QA processes and test strategy Use AI-assisted tools such as Claude, ChatGPT or similar platforms to support test design, defect analysis, troubleshooting and documentation Requirements 3+ years of experience in software quality assurance, web application testing or a related QA role Hands-on experience testing enterprise web applications, administrative consoles or SaaS platforms Familiarity with web technologies including HTML, CSS, JavaScript and modern browser behavior Experience validating backend APIs using Postman or similar API testing tools Strong understanding of authentication, authorization, permissions and role-based access control concepts Ability to create clear, detailed and reproducible test cases and defect reports Experience with Jira, TestRail, Confluence or similar test and defect management platforms Strong troubleshooting and analytical skills Strong written and verbal communication skills and ability to collaborate across Engineering, Product and QA teams Familiarity with enterprise identity technologies such as Active Directory, LDAP or similar platforms Ability and willingness to use AI-assisted tools effectively to improve testing, troubleshooting, analysis and documentation Due to this role’s involvement in GovCloud environments, qualified candidates must be a U.S. Person, defined as a U.S. citizen or lawful permanent resident Preferred Requirements Experience testing identity, cybersecurity or other security-sensitive enterprise applications Familiarity with cloud environments such as AWS or Azure Exposure to identity and access management protocols such as SAML, SCIM or SSO Familiarity with virtualization or containerization tools such as Docker or VMware Experience with automated web or API testing tools Benefits Medical, Dental & Vision (inclusive of domestic par",
-      "source": "weworkremotely",
-      "category": "remote_worldwide",
-      "type": "Remote Worldwide",
-      "sponsorship": false,
-      "date_posted": "Thu, 03 Dec 2026 18:32:40 +0000",
-      "scraped_at": "2026-12-04T10:02:30.348408",
+      "date_posted": "2026-12-04T04:36:26+00:00",
+      "scraped_at": "2026-12-05T17:40:48.064339",
       "match_score": 80,
       "match_reasons": [
-        "Strong match for web application testing and defect lifecycle management",
-        "Extensive experience in backend API testing using Postman and RESTful validations",
-        "100% remote position aligned with candidate preferences",
-        "Deep background in test case design, functional, and regression testing"
+        "Job title / description matches Software QA & Automation domain",
+        "Seniority level matches your 13+ years experience",
+        "Java matches your profile"
       ],
-      "missing_skills": [],
-      "nice_to_have_present": [
-        "Postman",
-        "API Automation",
-        "REST API Testing",
-        "Jira",
-        "Git",
-        "Functional Testing",
-        "Regression Testing"
+      "missing_skills": [
+        "Cypress"
       ],
+      "nice_to_have_present": [],
       "recommendation": "APPLY",
-      "recommendation_reason": "Candidate comfortably exceeds the core technical requirements for web and API testing, making them an excellent candidate for the role.",
+      "recommendation_reason": "Title and skill matching (deterministic fallback)",
       "seniority_match": true,
-      "remote_type": "fully_remote",
+      "remote_type": "not_specified",
       "job_domain": "software_qa",
-      "domain_confidence": 100,
-      "domain_reason": "Role focuses on functional, web, and API testing for software enterprise applications.",
-      "scored_by": "gemini",
+      "domain_confidence": 95,
+      "domain_reason": "Title matches Software QA: qa engineer · Software tech stack: testng, test automation",
+      "scored_by": "title_fallback",
+      "cover_note": "I am applying for the Middle/Senior General QA Engineer (Java) position at Solidgate.\n\nWith over 13 years of software quality assurance experience and strong proficiency in Java, I bring extensive hands-on expertise in REST API validation, integration testing, and backend verification. In my work across enterprise and logistics systems, I regularly validate API responses, error handling, authentication, authorization, and complex business logic. \n\nSolidgate’s focus on payment provider integrations maps directly to my background in requirement analysis, risk analysis, and test case design. Additionally, my experience building maintainable automation suites and executing automated tests within CI/CD pipelines will help maintain reliable, scalable test coverage across your services.",
       "bot_apply_status": "skipped_no_ats"
     },
     {
-      "id": "automation-engineer-4-sdet-api-automation-at-u-s-bank-4487559036",
-      "title": "Automation Engineer 4 (SDET/API automation)",
-      "company": "U.S. Bank",
-      "location": "Atlanta, GA",
-      "url": "https://www.linkedin.com/jobs/view/automation-engineer-4-sdet-api-automation-at-u-s-bank-4487559036",
+      "id": "weworkremotely_f0e1677e3194",
+      "title": "Senior SDET - Real Estate",
+      "company": "Truelogic Software",
+      "location": "Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/truelogic-software-senior-sdet-real-estate",
+      "description": "Headquarters: LatAm About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. By applying for this position, you’re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. Our Client A technology company building AI-powered solutions for the real estate industry, helping thousands of agents streamline property valuations, market research, and marketing through intelligent automation and innovative software platforms. Job Summary We are seeking an Agentic SDET to architect and implement AI-driven quality engineering solutions that enable high-velocity software delivery across web, desktop, and mobile applications. In this role, you will go beyond traditional test automation by building autonomous QA agents, agentic testing workflows, and intelligent automation pipelines. You will leverage AI tools to proactively explore applications, generate test coverage, validate AI-powered features, and improve the reliability of CI/CD processes. The ideal candidate combines strong software engineering and test automation expertise with advanced hands-on experience building AI agents and agentic workflows. You will also help establish AI-first testing practices and elevate engineering standards across the QA organization. Responsibilities Design, build, and operate autonomous QA agents and AI-driven testing workflows to explore applications, identify defects, and generate test coverage. Develop and scale end-to-end automation suites using Playwright (TypeScript) for web and desktop applications and Maestro for iOS and Android. Leverage agentic AI tools to generate tests from Linear tickets, application behavior, and system architecture, including self-healing automation. Proactively explore applications, APIs, and edge cases to identify coverage gaps and implement automated safeguards. Integrate automated testing into CI/CD pipelines, ensuring fast and reliable quality gates for every pull request and release. Test AI-powered applications and non-deterministic workflows, developing strategies to validate LLM outputs and agent behavior. Build custom AI agents, MCP servers, and LLM evaluation pipelines to improve testing efficiency and coverage. Investigate flaky tests and resolve root causes related to asynchronous execution, state isolation, and environment configuration. Collaborate with QA engineers and development teams to introduce AI-first testing practices and improve engineering standards. Document and share agentic workflows, mentor teammates, and promote continuous innovation across the QA organization. Qualifications and Job Requirements 5+ years of experience as an SDET or Software Engineer in Test, including at least 2 years building production-level E2E automation in CI/CD environments. Advanced, hands-on expertise in Playwright and TypeScript, with mobile automation experience using Maestro, Detox, or Appium. Proven professional experience building and using AI agents and agentic testing workflows, including tools such as Claude Code, Cursor Agents, MCPs, or equivalent platforms. Experience developing custom AI agents, MCP servers, or LLM-driven automation and evaluation pipelines. Strong understanding of CI/CD, test automation architecture, debugging, test reliability, and flaky test investigation. Experience testing AI-powered applications, LLM integrations, or non-deterministic agentic workflows. Strong software engineering fundamentals and the ability to independently build tools that solve complex testing challenges. Highly autonomous and proactive mindset, with strong problem-solving, collaboration, and written and verbal English communication skills. What We Offer 100% Remote Work: Enjoy the freedom to work from the location that helps you thrive. All it takes is a laptop and a reliable internet connection. Highly Competitive USD Pay: Earn an excellent, market-leading compensation in USD, that goes beyond typical market offerings. Paid Time Off: We value your well-being. Our paid time off policies ensure you have the chance to unwind and recharge when needed. Work with Autonomy: Enjoy the freedom to manage your time as long as the work gets done. Focus on results, not the clock. Work with Top American Companies: Grow your expertise working on innovative, high-impa",
+      "source": "weworkremotely",
+      "category": "remote_worldwide",
+      "type": "Remote Worldwide",
+      "sponsorship": false,
+      "date_posted": "Sat, 05 Dec 2026 11:20:04 +0000",
+      "scraped_at": "2026-12-05T17:40:59.839104",
+      "match_score": 80,
+      "match_reasons": [
+        "Job title / description matches Software QA & Automation domain",
+        "Seniority level matches your 13+ years experience",
+        "Playwright matches your profile"
+      ],
+      "missing_skills": [
+        "Cypress"
+      ],
+      "nice_to_have_present": [],
+      "recommendation": "APPLY",
+      "recommendation_reason": "Title and skill matching (deterministic fallback)",
+      "seniority_match": true,
+      "remote_type": "not_specified",
+      "job_domain": "software_qa",
+      "domain_confidence": 95,
+      "domain_reason": "Title matches Software QA: sdet · Software tech stack: playwright, appium, e2e automation, automated testing",
+      "scored_by": "title_fallback",
+      "bot_apply_status": "skipped_no_ats"
+    },
+    {
+      "id": "arbeitnow_6e0ef06e77ee",
+      "title": "Pega Tester - Dutch",
+      "company": "ubique systems",
+      "location": "Zoeterwoude",
+      "url": "https://www.arbeitnow.nl/jobs/companies/ubique-systems/pega-tester-dutch-zoeterwoude-15397",
+      "description": "Role overview Position: Pega Tester (Dutch Speaking) Location: Zoeterwoude, Netherlands Work Mode: Hybrid – 2–3 days onsite per week Engagement: Permanent & Contract Start: ASAP Key responsibilities Design and execute test plans, scenarios and test cases for Pega applications Perform functional, integration, regression and end-to-end testing Validate Pega case management, business rules, workflows and decision logic Test APIs and integrations with external systems Track and manage defects, and support UAT and production releases Contribute to test automation and Agile ceremonies What we are looking for 5+ years in software testing and quality assurance Hands-on testing of applications built on the Pega Platform API testing with Postman or SoapUI, plus SQL and database validation Experience with Jira, Xray or Azure DevOps in Agile/Scrum teams Fluent Dutch, spoken and written (mandatory) Able to work onsite in the Netherlands 2-3 days per week Find Jobs in Netherlands on Arbeitnow",
+      "source": "arbeitnow",
+      "category": "remote_worldwide",
+      "type": "Remote Worldwide",
+      "sponsorship": false,
+      "date_posted": "2026-12-05",
+      "scraped_at": "2026-12-05T17:40:38.674101",
+      "match_score": 75,
+      "match_reasons": [
+        "Job title / description matches Software QA & Automation domain",
+        "Mid-level position matches your profile",
+        "Postman matches your profile"
+      ],
+      "missing_skills": [
+        "Cypress"
+      ],
+      "nice_to_have_present": [],
+      "recommendation": "APPLY",
+      "recommendation_reason": "Title and skill matching (deterministic fallback)",
+      "seniority_match": true,
+      "remote_type": "not_specified",
+      "job_domain": "software_qa",
+      "domain_confidence": 85,
+      "domain_reason": "Software tech stack: postman, end-to-end testing, test automation, software testing",
+      "scored_by": "title_fallback",
+      "cover_note": "I am writing to apply for the Pega Tester role at ubique systems. With over 13 years of software quality assurance experience, I bring a strong background in designing test plans, executing functional, integration, regression, and end-to-end testing, and managing defect lifecycles across complex enterprise systems. My technical background includes extensive REST API validation using Postman to verify external service integrations, data handling, and authorization logic. Additionally, I work routinely within Agile Scrum frameworks using Jira for defect tracking and requirement analysis, alongside contributing automated test solutions. I look forward to discussing how my testing background and technical skills can support your quality objectives.",
+      "bot_apply_status": "skipped_no_ats"
+    },
+    {
+      "id": "arbeitnow_586ccab84eb2",
+      "title": "QA Engineer",
+      "company": "nice",
+      "location": "",
+      "url": "https://www.arbeitnow.nl/jobs/companies/nice/qa-engineer-77273",
+      "description": "At NiCE, we don’t limit our challenges. We challenge our limits. Always. We’re ambitious. We’re game changers. And we play to win. We set the highest standards and execute beyond them. And if you’re like us, we can offer you the ultimate career opportunity that will light a fire within you. QA Engineer – Alkmaar, Netherlands. So, what's the role all about? We are an energetic group of software builders based in Alkmaar, NL. We are technically oriented, skilled, quality focused, social and international and we foster a dynamic and inclusive culture where all contributions matter. Our offices are comfortable, reachable, and a proper work/life balance is important. We are building challenging new products that have impact and we need more of us to make that happen. Obviously, we offer good pay and benefits. What we do. We create Software Solutions for Financial Market Compliance. In short: we make and sell software that helps prevent and uncover financial fraud within large, global financial institutions. Global Financial Compliance regulations require that all communications of employees involved with financial transactions are recorded and our NICE Trading Recorder, which is capable of large-scale recording of voice audio (VoIP) and video, enables our customers to be compliant with those regulations. Our ambition is to totally rebuild our Trading Recorder. You can help us make our solution consume less resources, move to the cloud, be fault tolerant, distributed and secure and integrate with on-prem telephony systems but also cloud-based communication products like Microsoft Teams. How will you make an impact? Be part of a cross functional Scrum team that develops and supports specific components of our end product. You will be working hand in hand with the other R&D people Be involved in new feature development; provide input to POs and developers on the correct behaviour of the system Own the quality of your product, taking full responsibility of all functional – but also non-functional – aspects, like performance, stability, security, and maintainability Extend test coverage with automated scenarios and find new and innovative ways to automate new feature Have you got what it takes? A bachelor or master’s degree in Computer Science or equivalent A minimum of 4+ years in a software QA position and a fundamental understanding of Quality Assurance processes Hand-on experience with the design and execution of test plans and test cases for complex server applications An inherent interest in software development and an internal drive to guard the quality of our releases Good / practical English communication skills, both written and spoken, and the ability for direct and forward communication A social attitude and good spirits The less we do manually, the better: You have experience in test automation on both back-end and front-end, preferably using C# ASP.Net stack Bonus points for being ISTQB or ISEB or TMap certified Experience with agile software development principles You know how to do stress, performance, load and stability testing Knowledge is power: issue reporting and collaboration tools are 2nd nature to you (Atlassian Jira, Atlassian Confluence, X-Ray) You know how to deal with continuous integration and continuous delivery tools (Bamboo, Jenkins, GitLab, TeamCity) You have experience testing Cloud-based solutions All our systems are virtual, so you know how to administer test environments / Windows administration and work on the command line / shell We implement a solution using microservices, so using Postman and the like is also a plus Experience with the use of Wireshark, experience grooming log files/event lists, etc. Requisition ID : 12110 Reporting into : Group lead, QA Engineering Job Type : Individual Contributor. #LI-Hybrid About NiCE NICE Ltd. (NASDAQ: NICE) software products are used by 25,000+ global businesses, including 85 of the Fortune 100 corporations, to deliver extraordinary customer experiences, fight financial crime and ensure public safety. Every day, NiCE software manages more than 120 million customer interactions and monitors 3+ billion financial transactions.",
+      "source": "arbeitnow",
+      "category": "remote_worldwide",
+      "type": "Remote Worldwide",
+      "sponsorship": false,
+      "date_posted": "2026-12-05",
+      "scraped_at": "2026-12-05T17:40:38.693620",
+      "match_score": 75,
+      "match_reasons": [
+        "Job title / description matches Software QA & Automation domain",
+        "Mid-level position matches your profile",
+        "Postman matches your profile"
+      ],
+      "missing_skills": [
+        "Cypress"
+      ],
+      "nice_to_have_present": [],
+      "recommendation": "APPLY",
+      "recommendation_reason": "Title and skill matching (deterministic fallback)",
+      "seniority_match": true,
+      "remote_type": "not_specified",
+      "job_domain": "software_qa",
+      "domain_confidence": 95,
+      "domain_reason": "Title matches Software QA: qa engineer · Software tech stack: postman, test automation",
+      "scored_by": "title_fallback",
+      "bot_apply_status": "skipped_no_ats"
+    },
+    {
+      "id": "automation-tester-guidewire-policy-center-api-automation-at-capgemini-4497579238",
+      "title": "Automation Tester - Guidewire Policy Center & API Automation",
+      "company": "Capgemini",
+      "location": "Madison, WI",
+      "url": "https://www.linkedin.com/jobs/view/automation-tester-guidewire-policy-center-api-automation-at-capgemini-4497579238",
       "source": "linkedin",
       "category": "sponsorship_worldwide",
       "sponsorship": true,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:05:55.864444",
+      "date_posted": "2026-12-04",
+      "scraped_at": "2026-12-05T17:44:26.768850",
       "description": "",
       "type": "Outside Bangladesh Visa Sponsorship",
       "easy_apply": false,
@@ -113,251 +167,27 @@
       "remote_type": "not_specified",
       "job_domain": "software_qa",
       "domain_confidence": 95,
-      "domain_reason": "Title matches Software QA: sdet · Software tech stack: api automation",
+      "domain_reason": "Title matches Software QA: automation tester · Software tech stack: api automation",
       "scored_by": "title_fallback"
     },
     {
-      "id": "senior-test-automation-engineer-at-capgemini-4498221670",
-      "title": "Senior Test Automation Engineer",
-      "company": "Capgemini",
-      "location": "Nashville, TN",
-      "url": "https://www.linkedin.com/jobs/view/senior-test-automation-engineer-at-capgemini-4498221670",
-      "source": "linkedin",
-      "category": "sponsorship_worldwide",
-      "sponsorship": true,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:05:55.609789",
-      "description": "",
-      "type": "Outside Bangladesh Visa Sponsorship",
-      "easy_apply": false,
-      "match_score": 70,
-      "match_reasons": [
-        "Job title / description matches Software QA & Automation domain",
-        "Seniority level matches your 13+ years experience"
-      ],
-      "missing_skills": [
-        "Cypress"
-      ],
-      "nice_to_have_present": [],
-      "recommendation": "APPLY",
-      "recommendation_reason": "Title and skill matching (deterministic fallback)",
-      "seniority_match": true,
-      "remote_type": "not_specified",
-      "job_domain": "software_qa",
-      "domain_confidence": 95,
-      "domain_reason": "Title matches Software QA: test automation engineer · Software tech stack: test automation",
-      "scored_by": "title_fallback"
-    },
-    {
-      "id": "senior-ecommerce-qa-automation-engineer-at-cognizant-4497318445",
-      "title": "Senior eCommerce QA Automation Engineer",
-      "company": "Cognizant",
-      "location": "St Francis, AR",
-      "url": "https://www.linkedin.com/jobs/view/senior-ecommerce-qa-automation-engineer-at-cognizant-4497318445",
-      "source": "linkedin",
-      "category": "sponsorship_worldwide",
-      "sponsorship": true,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:05:55.734562",
-      "description": "",
-      "type": "Outside Bangladesh Visa Sponsorship",
-      "easy_apply": false,
-      "match_score": 70,
-      "match_reasons": [
-        "Job title / description matches Software QA & Automation domain",
-        "Seniority level matches your 13+ years experience"
-      ],
-      "missing_skills": [
-        "Cypress"
-      ],
-      "nice_to_have_present": [],
-      "recommendation": "APPLY",
-      "recommendation_reason": "Title and skill matching (deterministic fallback)",
-      "seniority_match": true,
-      "remote_type": "not_specified",
-      "job_domain": "software_qa",
-      "domain_confidence": 85,
-      "domain_reason": "Title matches Software QA: qa automation engineer",
-      "scored_by": "title_fallback"
-    },
-    {
-      "id": "senior-software-engineer-in-test-%E2%80%93-financial-services-at-paypal-4498256725",
-      "title": "Senior Software Engineer in Test – Financial Services",
-      "company": "PayPal",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/senior-software-engineer-in-test-%E2%80%93-financial-services-at-paypal-4498256725",
-      "source": "linkedin",
-      "category": "sponsorship_worldwide",
-      "sponsorship": true,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:05:55.774788",
-      "description": "",
-      "type": "Outside Bangladesh Visa Sponsorship",
-      "easy_apply": false,
-      "match_score": 70,
-      "match_reasons": [
-        "Job title / description matches Software QA & Automation domain",
-        "Seniority level matches your 13+ years experience"
-      ],
-      "missing_skills": [
-        "Cypress"
-      ],
-      "nice_to_have_present": [],
-      "recommendation": "APPLY",
-      "recommendation_reason": "Title and skill matching (deterministic fallback)",
-      "seniority_match": true,
-      "remote_type": "not_specified",
-      "job_domain": "software_qa",
-      "domain_confidence": 85,
-      "domain_reason": "Title matches Software QA: software engineer in test",
-      "scored_by": "title_fallback"
-    },
-    {
-      "id": "senior-test-engineer-at-leidos-4495458256",
-      "title": "Senior Test Engineer",
-      "company": "Leidos",
-      "location": "Chantilly, VA",
-      "url": "https://www.linkedin.com/jobs/view/senior-test-engineer-at-leidos-4495458256",
-      "source": "linkedin",
-      "category": "sponsorship_worldwide",
-      "sponsorship": true,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:05:55.946896",
-      "description": "",
-      "type": "Outside Bangladesh Visa Sponsorship",
-      "easy_apply": false,
-      "match_score": 70,
-      "match_reasons": [
-        "Job title / description matches Software QA & Automation domain",
-        "Seniority level matches your 13+ years experience"
-      ],
-      "missing_skills": [
-        "Cypress"
-      ],
-      "nice_to_have_present": [],
-      "recommendation": "APPLY",
-      "recommendation_reason": "Title and skill matching (deterministic fallback)",
-      "seniority_match": true,
-      "remote_type": "not_specified",
-      "job_domain": "software_qa",
-      "domain_confidence": 85,
-      "domain_reason": "Title matches Software QA: test engineer",
-      "scored_by": "title_fallback"
-    },
-    {
-      "id": "principal-software-quality-engineer-rest-assured-or-karate-at-fidelity-investments-4482407099",
-      "title": "Principal Software Quality Engineer (Rest Assured or Karate)",
-      "company": "Fidelity Investments",
-      "location": "Roanoke, TX",
-      "url": "https://www.linkedin.com/jobs/view/principal-software-quality-engineer-rest-assured-or-karate-at-fidelity-investments-4482407099",
-      "source": "linkedin",
-      "category": "sponsorship_worldwide",
-      "sponsorship": true,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:06:07.697638",
-      "description": "",
-      "type": "Outside Bangladesh Visa Sponsorship",
-      "easy_apply": false,
-      "match_score": 70,
-      "match_reasons": [
-        "Job title / description matches Software QA & Automation domain",
-        "Seniority level matches your 13+ years experience"
-      ],
-      "missing_skills": [
-        "Cypress"
-      ],
-      "nice_to_have_present": [],
-      "recommendation": "APPLY",
-      "recommendation_reason": "Title and skill matching (deterministic fallback)",
-      "seniority_match": true,
-      "remote_type": "not_specified",
-      "job_domain": "software_qa",
-      "domain_confidence": 95,
-      "domain_reason": "Title matches Software QA: software quality engineer · Software tech stack: rest assured, karate",
-      "scored_by": "title_fallback"
-    },
-    {
-      "id": "senior-propulsion-test-engineer-at-the-exploration-company-4472308883",
-      "title": "Senior Propulsion Test Engineer",
-      "company": "The Exploration Company",
-      "location": "Bordeaux, Nouvelle-Aquitaine, France",
-      "url": "https://fr.linkedin.com/jobs/view/senior-propulsion-test-engineer-at-the-exploration-company-4472308883",
-      "source": "linkedin",
-      "category": "sponsorship_worldwide",
-      "sponsorship": true,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:06:20.822007",
-      "description": "",
-      "type": "Outside Bangladesh Visa Sponsorship",
-      "easy_apply": false,
-      "match_score": 70,
-      "match_reasons": [
-        "Job title / description matches Software QA & Automation domain",
-        "Seniority level matches your 13+ years experience"
-      ],
-      "missing_skills": [
-        "Cypress"
-      ],
-      "nice_to_have_present": [],
-      "recommendation": "APPLY",
-      "recommendation_reason": "Title and skill matching (deterministic fallback)",
-      "seniority_match": true,
-      "remote_type": "not_specified",
-      "job_domain": "software_qa",
-      "domain_confidence": 85,
-      "domain_reason": "Title matches Software QA: test engineer",
-      "scored_by": "title_fallback"
-    },
-    {
-      "id": "quality-assurance-automation-engineer-at-acro-service-corp-4497326921",
-      "title": "Quality Assurance Automation Engineer",
-      "company": "Acro Service Corp",
-      "location": "Albuquerque-Santa Fe Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/quality-assurance-automation-engineer-at-acro-service-corp-4497326921",
+      "id": "senior-software-development-engineer-in-test-sdet-at-steris-4487515957",
+      "title": "Senior Software Development Engineer in Test (SDET)",
+      "company": "STERIS",
+      "location": "Mentor, OH",
+      "url": "https://www.linkedin.com/jobs/view/senior-software-development-engineer-in-test-sdet-at-steris-4487515957",
       "source": "linkedin",
       "category": "remote_worldwide",
       "sponsorship": false,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:03:41.696752",
+      "date_posted": "2026-12-04",
+      "scraped_at": "2026-12-05T17:42:12.529216",
       "description": "",
       "type": "Remote Worldwide",
       "easy_apply": false,
-      "match_score": 65,
+      "match_score": 70,
       "match_reasons": [
         "Job title / description matches Software QA & Automation domain",
-        "Mid-level position matches your profile"
-      ],
-      "missing_skills": [
-        "Cypress"
-      ],
-      "nice_to_have_present": [],
-      "recommendation": "APPLY",
-      "recommendation_reason": "Title and skill matching (deterministic fallback)",
-      "seniority_match": true,
-      "remote_type": "not_specified",
-      "job_domain": "software_qa",
-      "domain_confidence": 85,
-      "domain_reason": "Title matches Software QA: automation engineer",
-      "scored_by": "title_fallback"
-    },
-    {
-      "id": "sdet-supplier-exchange-at-trimble-inc-4481159155",
-      "title": "SDET - Supplier Exchange",
-      "company": "Trimble Inc.",
-      "location": "Knoxville, TN",
-      "url": "https://www.linkedin.com/jobs/view/sdet-supplier-exchange-at-trimble-inc-4481159155",
-      "source": "linkedin",
-      "category": "remote_worldwide",
-      "sponsorship": false,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:03:41.742630",
-      "description": "",
-      "type": "Remote Worldwide",
-      "easy_apply": false,
-      "match_score": 65,
-      "match_reasons": [
-        "Job title / description matches Software QA & Automation domain",
-        "Mid-level position matches your profile"
+        "Seniority level matches your 13+ years experience"
       ],
       "missing_skills": [
         "Cypress"
@@ -373,23 +203,23 @@
       "scored_by": "title_fallback"
     },
     {
-      "id": "sdet-%E2%80%93-software-development-engineer-in-test-at-precision-technologies-4497383126",
-      "title": "SDET – Software Development Engineer in Test",
-      "company": "Precision Technologies",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/sdet-%E2%80%93-software-development-engineer-in-test-at-precision-technologies-4497383126",
+      "id": "senior-software-test-engineer-at-arm-4481688397",
+      "title": "Senior Software Test Engineer",
+      "company": "Arm",
+      "location": "Budapest, Budapest, Hungary",
+      "url": "https://hu.linkedin.com/jobs/view/senior-software-test-engineer-at-arm-4481688397",
       "source": "linkedin",
       "category": "sponsorship_worldwide",
       "sponsorship": true,
       "date_posted": "2026-12-04",
-      "scraped_at": "2026-12-04T10:05:55.551696",
+      "scraped_at": "2026-12-05T17:44:52.538268",
       "description": "",
       "type": "Outside Bangladesh Visa Sponsorship",
       "easy_apply": false,
-      "match_score": 65,
+      "match_score": 70,
       "match_reasons": [
         "Job title / description matches Software QA & Automation domain",
-        "Mid-level position matches your profile"
+        "Seniority level matches your 13+ years experience"
       ],
       "missing_skills": [
         "Cypress"
@@ -401,123 +231,27 @@
       "remote_type": "not_specified",
       "job_domain": "software_qa",
       "domain_confidence": 85,
-      "domain_reason": "Title matches Software QA: sdet",
+      "domain_reason": "Title matches Software QA: software test engineer",
       "scored_by": "title_fallback"
     },
     {
-      "id": "sdet-contractor-at-sony-interactive-entertainment-4495481619",
-      "title": "SDET Contractor",
-      "company": "Sony Interactive Entertainment",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/sdet-contractor-at-sony-interactive-entertainment-4495481619",
-      "source": "linkedin",
-      "category": "sponsorship_worldwide",
-      "sponsorship": true,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:05:55.651545",
-      "description": "",
-      "type": "Outside Bangladesh Visa Sponsorship",
-      "easy_apply": false,
-      "match_score": 65,
-      "match_reasons": [
-        "Job title / description matches Software QA & Automation domain",
-        "Mid-level position matches your profile"
-      ],
-      "missing_skills": [
-        "Cypress"
-      ],
-      "nice_to_have_present": [],
-      "recommendation": "APPLY",
-      "recommendation_reason": "Title and skill matching (deterministic fallback)",
-      "seniority_match": true,
-      "remote_type": "not_specified",
-      "job_domain": "software_qa",
-      "domain_confidence": 85,
-      "domain_reason": "Title matches Software QA: sdet",
-      "scored_by": "title_fallback"
-    },
-    {
-      "id": "software-development-engineer-in-test-sdet-at-mphasis-4471203593",
-      "title": "SOFTWARE DEVELOPMENT ENGINEER IN TEST (SDET)",
-      "company": "Mphasis",
-      "location": "Georgia, United States",
-      "url": "https://www.linkedin.com/jobs/view/software-development-engineer-in-test-sdet-at-mphasis-4471203593",
-      "source": "linkedin",
-      "category": "sponsorship_worldwide",
-      "sponsorship": true,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:05:55.693624",
-      "description": "",
-      "type": "Outside Bangladesh Visa Sponsorship",
-      "easy_apply": false,
-      "match_score": 65,
-      "match_reasons": [
-        "Job title / description matches Software QA & Automation domain",
-        "Mid-level position matches your profile"
-      ],
-      "missing_skills": [
-        "Cypress"
-      ],
-      "nice_to_have_present": [],
-      "recommendation": "APPLY",
-      "recommendation_reason": "Title and skill matching (deterministic fallback)",
-      "seniority_match": true,
-      "remote_type": "not_specified",
-      "job_domain": "software_qa",
-      "domain_confidence": 85,
-      "domain_reason": "Title matches Software QA: sdet",
-      "scored_by": "title_fallback"
-    },
-    {
-      "id": "qa-automation-engineer-reentry-opportunity-at-precision-technologies-4497363859",
-      "title": "QA Automation Engineer- ReEntry Opportunity",
-      "company": "Precision Technologies",
-      "location": "United States",
-      "url": "https://www.linkedin.com/jobs/view/qa-automation-engineer-reentry-opportunity-at-precision-technologies-4497363859",
+      "id": "principal-test-engineer-at-vitality-4497578785",
+      "title": "Principal Test Engineer",
+      "company": "Vitality",
+      "location": "Bournemouth, England, United Kingdom",
+      "url": "https://uk.linkedin.com/jobs/view/principal-test-engineer-at-vitality-4497578785",
       "source": "linkedin",
       "category": "sponsorship_worldwide",
       "sponsorship": true,
       "date_posted": "2026-12-04",
-      "scraped_at": "2026-12-04T10:05:55.816258",
+      "scraped_at": "2026-12-05T17:44:52.638505",
       "description": "",
       "type": "Outside Bangladesh Visa Sponsorship",
       "easy_apply": false,
-      "match_score": 65,
+      "match_score": 70,
       "match_reasons": [
         "Job title / description matches Software QA & Automation domain",
-        "Mid-level position matches your profile"
-      ],
-      "missing_skills": [
-        "Cypress"
-      ],
-      "nice_to_have_present": [],
-      "recommendation": "APPLY",
-      "recommendation_reason": "Title and skill matching (deterministic fallback)",
-      "seniority_match": true,
-      "remote_type": "not_specified",
-      "job_domain": "software_qa",
-      "domain_confidence": 85,
-      "domain_reason": "Title matches Software QA: qa automation engineer",
-      "scored_by": "title_fallback"
-    },
-    {
-      "id": "sil-test-engineer-sdv-at-pentangle-tech-services-p5-group-4497303293",
-      "title": "SIL Test Engineer - SDV",
-      "company": "Pentangle Tech Services | P5 Group",
-      "location": "Warrendale, PA",
-      "url": "https://www.linkedin.com/jobs/view/sil-test-engineer-sdv-at-pentangle-tech-services-p5-group-4497303293",
-      "source": "linkedin",
-      "category": "sponsorship_worldwide",
-      "sponsorship": true,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:06:07.614587",
-      "description": "",
-      "type": "Outside Bangladesh Visa Sponsorship",
-      "easy_apply": false,
-      "match_score": 65,
-      "match_reasons": [
-        "Job title / description matches Software QA & Automation domain",
-        "Mid-level position matches your profile"
+        "Seniority level matches your 13+ years experience"
       ],
       "missing_skills": [
         "Cypress"
@@ -533,23 +267,55 @@
       "scored_by": "title_fallback"
     },
     {
-      "id": "test-automation-engineer-at-capgemini-4487173062",
-      "title": "Test Automation Engineer",
-      "company": "Capgemini",
-      "location": "Bordeaux, Nouvelle-Aquitaine, France",
-      "url": "https://fr.linkedin.com/jobs/view/test-automation-engineer-at-capgemini-4487173062",
+      "id": "senior-qa-engineer-relocation-to-croatia-at-oradian-4497532361",
+      "title": "Senior QA Engineer - Relocation to Croatia",
+      "company": "Oradian",
+      "location": "Belgrade, Serbia",
+      "url": "https://rs.linkedin.com/jobs/view/senior-qa-engineer-relocation-to-croatia-at-oradian-4497532361",
       "source": "linkedin",
       "category": "sponsorship_worldwide",
       "sponsorship": true,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:06:20.777541",
+      "date_posted": "2026-12-04",
+      "scraped_at": "2026-12-05T17:44:52.690089",
       "description": "",
       "type": "Outside Bangladesh Visa Sponsorship",
       "easy_apply": false,
-      "match_score": 65,
+      "match_score": 70,
       "match_reasons": [
         "Job title / description matches Software QA & Automation domain",
-        "Mid-level position matches your profile"
+        "Seniority level matches your 13+ years experience"
+      ],
+      "missing_skills": [
+        "Cypress"
+      ],
+      "nice_to_have_present": [],
+      "recommendation": "APPLY",
+      "recommendation_reason": "Title and skill matching (deterministic fallback)",
+      "seniority_match": true,
+      "remote_type": "not_specified",
+      "job_domain": "software_qa",
+      "domain_confidence": 85,
+      "domain_reason": "Title matches Software QA: qa engineer",
+      "scored_by": "title_fallback"
+    },
+    {
+      "id": "senior-test-automation-engineer-m-w-d-at-instaffo-4490380049",
+      "title": "(Senior) Test Automation Engineer (m/w/d)",
+      "company": "Instaffo",
+      "location": "Cologne, North Rhine-Westphalia, Germany",
+      "url": "https://de.linkedin.com/jobs/view/senior-test-automation-engineer-m-w-d-at-instaffo-4490380049",
+      "source": "linkedin",
+      "category": "sponsorship_worldwide",
+      "sponsorship": true,
+      "date_posted": "2026-12-04",
+      "scraped_at": "2026-12-05T17:44:52.793905",
+      "description": "",
+      "type": "Outside Bangladesh Visa Sponsorship",
+      "easy_apply": false,
+      "match_score": 70,
+      "match_reasons": [
+        "Job title / description matches Software QA & Automation domain",
+        "Seniority level matches your 13+ years experience"
       ],
       "missing_skills": [
         "Cypress"
@@ -565,23 +331,23 @@
       "scored_by": "title_fallback"
     },
     {
-      "id": "software-quality-test-automation-engineer-all-genders-at-trissential-4496756189",
-      "title": "Software Quality - Test Automation Engineer (all genders)",
-      "company": "Trissential",
-      "location": "Munich, Bavaria, Germany",
-      "url": "https://de.linkedin.com/jobs/view/software-quality-test-automation-engineer-all-genders-at-trissential-4496756189",
+      "id": "senior-qa-engineer-m-w-d-%E2%80%93-integration-test-automation-at-peter-d%C3%B6hle-schiffahrts-kg-4419173368",
+      "title": "Senior QA Engineer (m/w/d) – Integration & Test Automation",
+      "company": "Peter Döhle Schiffahrts-KG",
+      "location": "Hamburg, Hamburg, Germany",
+      "url": "https://de.linkedin.com/jobs/view/senior-qa-engineer-m-w-d-%E2%80%93-integration-test-automation-at-peter-d%C3%B6hle-schiffahrts-kg-4419173368",
       "source": "linkedin",
       "category": "sponsorship_worldwide",
       "sponsorship": true,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:06:20.948053",
+      "date_posted": "2026-12-04",
+      "scraped_at": "2026-12-05T17:44:52.944928",
       "description": "",
       "type": "Outside Bangladesh Visa Sponsorship",
       "easy_apply": false,
-      "match_score": 65,
+      "match_score": 70,
       "match_reasons": [
         "Job title / description matches Software QA & Automation domain",
-        "Mid-level position matches your profile"
+        "Seniority level matches your 13+ years experience"
       ],
       "missing_skills": [
         "Cypress"
@@ -593,65 +359,257 @@
       "remote_type": "not_specified",
       "job_domain": "software_qa",
       "domain_confidence": 95,
-      "domain_reason": "Title matches Software QA: test automation engineer · Software tech stack: test automation",
+      "domain_reason": "Title matches Software QA: qa engineer · Software tech stack: test automation",
       "scored_by": "title_fallback"
     },
     {
-      "id": "jobicy_9ca40858b461",
-      "title": "Senior SDET - Real Estate",
-      "company": "Truelogic",
-      "location": "Brazil",
-      "url": "https://jobicy.com/jobs/166415-senior-sdet-real-estate",
-      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. By applying for this position, you’re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. Our Client A technology company building AI-powered solutions for the real estate industry, helping thousands of agents streamline property valuations, market research, and marketing through intelligent automation and innovative software platforms. Job Summary We are seeking an Agentic SDET to architect and implement AI-driven quality engineering solutions that enable high-velocity software delivery across web, desktop, and mobile applications. In this role, you will go beyond traditional test automation by building autonomous QA agents, agentic testing workflows, and intelligent automation pipelines. You will leverage AI tools to proactively explore applications, generate test coverage, validate AI-powered features, and improve the reliability of CI/CD processes. The ideal candidate combines strong software engineering and test automation expertise with advanced hands-on experience building AI agents and agentic workflows. You will also help establish AI-first testing practices and elevate engineering standards across the QA organization. Responsibilities Design, build, and operate autonomous QA agents and AI-driven testing workflows to explore applications, identify defects, and generate test coverage. Develop and scale end-to-end automation suites using Playwright (TypeScript) for web and desktop applications and Maestro for iOS and Android. Leverage agentic AI tools to generate tests from Linear tickets, application behavior, and system architecture, including self-healing automation. Proactively explore applications, APIs, and edge cases to identify coverage gaps and implement automated safeguards. Integrate automated testing into CI/CD pipelines, ensuring fast and reliable quality gates for every pull request and release. Test AI-powered applications and non-deterministic workflows, developing strategies to validate LLM outputs and agent behavior. Build custom AI agents, MCP servers, and LLM evaluation pipelines to improve testing efficiency and coverage. Investigate flaky tests and resolve root causes related to asynchronous execution, state isolation, and environment configuration. Collaborate with QA engineers and development teams to introduce AI-first testing practices and improve engineering standards. Document and share agentic workflows, mentor teammates, and promote continuous innovation across the QA organization. Qualifications and Job Requirements 5+ years of experience as an SDET or Software Engineer in Test, including at least 2 years building production-level E2E automation in CI/CD environments. Advanced, hands-on expertise in Playwright and TypeScript, with mobile automation experience using Maestro, Detox, or Appium. Proven professional experience building and using AI agents and agentic testing workflows, including tools such as Claude Code, Cursor Agents, MCPs, or equivalent platforms. Experience developing custom AI agents, MCP servers, or LLM-driven automation and evaluation pipelines. Strong understanding of CI/CD, test automation architecture, debugging, test reliability, and flaky test investigation. Experience testing AI-powered applications, LLM integrations, or non-deterministic agentic workflows. Strong software engineering fundamentals and the ability to independently build tools that solve complex testing challenges. Highly autonomous and proactive mindset, with strong problem-solving, collaboration, and written and verbal English communication skills. What We Offer 100% Remote Work: Enjoy the freedom to work from the location that helps you thrive. All it takes is a laptop and a reliable internet connection. Highly Competitive USD Pay: Earn an excellent, market-leading compensation in USD, that goes beyond typical market offerings. Paid Time Off: We value your well-being. Our paid time off policies ensure you have the chance to unwind and recharge when needed. Work with Autonomy: Enjoy the freedom to manage your time as long as the work gets done. Focus on results, not the clock. Work with Top American Companies: Grow your expertise working on innovative, high-impact projects with Ind",
-      "source": "jobicy",
+      "id": "arbeitnow_1ce5a31bfbdf",
+      "title": "Senior Quality Assurance Engineer (f/m/d)",
+      "company": "Zeal Network",
+      "location": "Hamburg",
+      "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-quality-assurance-engineer-hamburg-381512",
+      "description": "ZEAL Network SE is a leading international provider of online lottery products, operating for over 20 years with brands like LOTTO24 and Tipp24. As Germany’s largest digital lottery operator and a trusted partner of Spain’s ONCE, we are passionate about shaping the future of lottery experiences. Freiheit+ is one of ZEAL's new German state-licensed social lottery that gives participants the chance to win €5,000 every month for 15 years, plus a one-time prize of €250,000. Every ticket sold supports educational projects, with at least 30% of proceeds directly funding initiatives for a good cause. Freiheit+ perfectly combines the dream of lifelong financial freedom with the opportunity to make a real difference, reflecting ZEAL’s commitment to offering innovative, socially impactful lottery experiences. As a Senior Quality Assurance Engineer (f/m/d), you'll be the guardian of product quality, ensuring our solutions meet the highest standards throughout the entire development lifecycle. Your tasks: Technically design, develop and maintain automated tests, complemented by manual and exploratory testing, continuously growing our E2E test coverage in step with the product. Collaborate within a dynamic, cross-functional team including a Product Owner, Software Engineers and a Designer in our agile environment, actively contributing to the development of new products and frontends. Own, shape and refine our test strategies for the frontend, prioritizing based on risk and business impact, with a keen focus on delivering a seamless user experience for our customers while preventing any unwelcome surprises. Proactively communicate test coverage, quality status and risks, enabling the team to make informed delivery decisions. Act according to security, usability, and performance best practices to guarantee a superb user experience. Own, expand and nurture our E2E test pipeline, keeping it stable, fast and reliable, and enabling tests for other teams while offering our own tests for integration into their pipelines. Continuously improve our tests using new technologies and approaches. Build a solid functional and high-level technical understanding of company-wide processes to effectively test complex user flows and identify edge cases. What you offer us: Several years of experience and a strong background in testing web applications. Extensive hands-on experience in creating and maintaining automated frontend tests. Thinking outside the box and exploring multiple ways to test, including E2E UI tests, accessibility, page performance, and more. Active communication and collaboration with other QAs to share knowledge, exchange best practices, and learn from each other. Proficiency in the Playwright test framework using TypeScript, or comparable hands-on experience with other modern E2E frameworks such as Cypress. Experience in maintaining and improving CI/CD test pipelines, including diagnosing and resolving flaky tests. A solid grasp of working within a microservices environment where features are frequently and rapidly released (continuous delivery). An enthusiasm for collaborative work within self-organized teams, coupled with the willingness to take full ownership and responsibility for quality topics. A proactive communication style and excellent communication skills in English, fostering a collaborative and cooperative atmosphere; German is appreciated but not required. What we offer: State-of-the-art technologies and an agile environment (Check our Tech Radar: https://lotto24.github.io/tech-radar/ ) A modern, dynamic culture grounded in the success of a leading-edge e-commerce company. A talented team of ambitious, like-minded colleagues where your knowledge and ideas truly make an impact. Ongoing personal growth, supported by an annual development budget of €1,500 to invest in your professional development. Trust and autonomy, no micromanagement, just confidence in your ability to deliver and excel. Flexible work options with a hybrid setup focused on results. Unlimited vacation days in addition to your yearly 30-day vacation allowance. Opportunity for workations abroad using our WorkFlex tool. Monthly mobility allowance of €30 to use on the mobility option of your choice (e.g., the Deutschlandticket), plus access to a company bike leasing program. Company pension scheme, provided in partnership with Degura, to support your future financial security. Subsidized EGYM WELLPASS membership, with a contribution of only €25 per month, giving you access to a wide range of gyms and sports options across Germany. Quarterly company events, along with regular team activities and informal gatherings, a favorite being our Healthy Tuesday lunches or Treat Thursdays in the office! Sounds exciting? Great! We're looking forward to receiving your online application. Find more English Speaking Jobs in Germany on Arbeitnow",
+      "source": "arbeitnow",
       "category": "remote_worldwide",
       "type": "Remote Worldwide",
       "sponsorship": false,
-      "date_posted": "2026-12-03T13:36:19+00:00",
-      "scraped_at": "2026-12-04T10:02:17.155618",
-      "match_score": 55,
+      "date_posted": "2026-12-05",
+      "scraped_at": "2026-12-05T17:40:36.809628",
+      "match_score": 68,
       "match_reasons": [
-        "Core Software QA / SDET role matching candidate's senior profile",
-        "Strong technical match with Playwright and TypeScript for web automation",
-        "Extensive experience in API testing, CI/CD test execution, and end-to-end automation strategy"
+        "Excellent match for senior-level QA with 13 years of experience",
+        "Strong hands-on expertise in frontend web test automation (Playwright, Selenium WebDriver)",
+        "Extensive experience in CI/CD pipeline test execution and E2E test framework maintenance",
+        "Solid background in test strategy, risk-based testing, and exploratory testing"
       ],
-      "missing_skills": [
-        "Maestro (mobile automation)",
-        "Autonomous QA agents / Agentic AI testing workflows",
-        "Self-healing automation frameworks"
-      ],
+      "missing_skills": [],
       "nice_to_have_present": [
+        "Playwright",
+        "TypeScript",
+        "CI/CD Pipelines",
         "GitHub Actions",
-        "Postman",
         "Jira",
-        "Mobile Automation"
+        "K6"
       ],
       "recommendation": "CONSIDER",
-      "recommendation_reason": "Candidate has excellent senior automation skills and directly matches Playwright/TypeScript requirements, but the role requires Brazil/LATAM residency for nearshore staffing and specialized agentic AI testing experience.",
+      "recommendation_reason": "Outstanding technical and seniority alignment with web automation and E2E testing requirements, but location is specified as Hamburg (Germany) with no explicit worldwide remote option mentioned.",
       "seniority_match": true,
-      "remote_type": "hybrid_or_onsite",
+      "remote_type": "onsite",
       "job_domain": "software_qa",
-      "domain_confidence": 98,
-      "domain_reason": "Role is a Senior SDET position focused on software quality engineering, end-to-end automation with Playwright/TypeScript, mobile testing, and AI-driven test frameworks.",
+      "domain_confidence": 100,
+      "domain_reason": "The role is specifically for a Senior Quality Assurance Engineer focused on web application test automation, E2E testing, and CI/CD pipelines.",
       "scored_by": "gemini"
     },
     {
-      "id": "junior-test-engineer-autosar-irc307419-at-globallogic-4481369418",
-      "title": "Junior Test Engineer (AUTOSAR ) IRC307419",
-      "company": "GlobalLogic",
-      "location": "Gothenburg, Västra Götaland County, Sweden",
-      "url": "https://se.linkedin.com/jobs/view/junior-test-engineer-autosar-irc307419-at-globallogic-4481369418",
+      "id": "qa-engineer-%E2%80%93-automation-at-bright-vision-technologies-4497706701",
+      "title": "QA Engineer – Automation",
+      "company": "Bright Vision Technologies",
+      "location": "Plano, TX",
+      "url": "https://www.linkedin.com/jobs/view/qa-engineer-%E2%80%93-automation-at-bright-vision-technologies-4497706701",
+      "source": "linkedin",
+      "category": "remote_worldwide",
+      "sponsorship": false,
+      "date_posted": "2026-12-05",
+      "scraped_at": "2026-12-05T17:42:12.467338",
+      "description": "",
+      "type": "Remote Worldwide",
+      "easy_apply": false,
+      "match_score": 65,
+      "match_reasons": [
+        "Job title / description matches Software QA & Automation domain",
+        "Mid-level position matches your profile"
+      ],
+      "missing_skills": [
+        "Cypress"
+      ],
+      "nice_to_have_present": [],
+      "recommendation": "APPLY",
+      "recommendation_reason": "Title and skill matching (deterministic fallback)",
+      "seniority_match": true,
+      "remote_type": "not_specified",
+      "job_domain": "software_qa",
+      "domain_confidence": 85,
+      "domain_reason": "Title matches Software QA: qa engineer",
+      "scored_by": "title_fallback"
+    },
+    {
+      "id": "qa-automation-engineer-with-ai-ml-at-tata-consultancy-services-4471516601",
+      "title": "QA Automation Engineer with AI/ML",
+      "company": "Tata Consultancy Services",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/qa-automation-engineer-with-ai-ml-at-tata-consultancy-services-4471516601",
+      "source": "linkedin",
+      "category": "remote_worldwide",
+      "sponsorship": false,
+      "date_posted": "2026-12-04",
+      "scraped_at": "2026-12-05T17:42:12.584045",
+      "description": "",
+      "type": "Remote Worldwide",
+      "easy_apply": false,
+      "match_score": 65,
+      "match_reasons": [
+        "Job title / description matches Software QA & Automation domain",
+        "Mid-level position matches your profile"
+      ],
+      "missing_skills": [
+        "Cypress"
+      ],
+      "nice_to_have_present": [],
+      "recommendation": "APPLY",
+      "recommendation_reason": "Title and skill matching (deterministic fallback)",
+      "seniority_match": true,
+      "remote_type": "not_specified",
+      "job_domain": "software_qa",
+      "domain_confidence": 85,
+      "domain_reason": "Title matches Software QA: qa automation engineer",
+      "scored_by": "title_fallback"
+    },
+    {
+      "id": "software-development-engineer-in-test-ii-at-akamai-technologies-4482843317",
+      "title": "Software Development Engineer in Test II",
+      "company": "Akamai Technologies",
+      "location": "Cambridge, MA",
+      "url": "https://www.linkedin.com/jobs/view/software-development-engineer-in-test-ii-at-akamai-technologies-4482843317",
+      "source": "linkedin",
+      "category": "remote_worldwide",
+      "sponsorship": false,
+      "date_posted": "2026-12-05",
+      "scraped_at": "2026-12-05T17:42:24.517763",
+      "description": "",
+      "type": "Remote Worldwide",
+      "easy_apply": false,
+      "match_score": 65,
+      "match_reasons": [
+        "Job title / description matches Software QA & Automation domain",
+        "Mid-level position matches your profile"
+      ],
+      "missing_skills": [
+        "Cypress"
+      ],
+      "nice_to_have_present": [],
+      "recommendation": "APPLY",
+      "recommendation_reason": "Title and skill matching (deterministic fallback)",
+      "seniority_match": true,
+      "remote_type": "not_specified",
+      "job_domain": "software_qa",
+      "domain_confidence": 85,
+      "domain_reason": "Title matches Software QA: software development engineer in test",
+      "scored_by": "title_fallback"
+    },
+    {
+      "id": "sr-software-engineer-test-sdet-paze-at-early-warning-4498843071",
+      "title": "Sr. Software Engineer - Test (SDET), Paze",
+      "company": "Early Warning",
+      "location": "Scottsdale, AZ",
+      "url": "https://www.linkedin.com/jobs/view/sr-software-engineer-test-sdet-paze-at-early-warning-4498843071",
       "source": "linkedin",
       "category": "sponsorship_worldwide",
       "sponsorship": true,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:06:20.988935",
+      "date_posted": "2026-12-04",
+      "scraped_at": "2026-12-05T17:44:26.862365",
       "description": "",
       "type": "Outside Bangladesh Visa Sponsorship",
       "easy_apply": false,
-      "match_score": 50,
+      "match_score": 65,
       "match_reasons": [
-        "Job title / description matches Software QA & Automation domain"
+        "Job title / description matches Software QA & Automation domain",
+        "Mid-level position matches your profile"
+      ],
+      "missing_skills": [
+        "Cypress"
+      ],
+      "nice_to_have_present": [],
+      "recommendation": "APPLY",
+      "recommendation_reason": "Title and skill matching (deterministic fallback)",
+      "seniority_match": true,
+      "remote_type": "not_specified",
+      "job_domain": "software_qa",
+      "domain_confidence": 85,
+      "domain_reason": "Title matches Software QA: sdet",
+      "scored_by": "title_fallback"
+    },
+    {
+      "id": "sr-automation-test-engineer-at-primary-talent-partners-4498550439",
+      "title": "Sr Automation Test Engineer",
+      "company": "Primary Talent Partners",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/sr-automation-test-engineer-at-primary-talent-partners-4498550439",
+      "source": "linkedin",
+      "category": "sponsorship_worldwide",
+      "sponsorship": true,
+      "date_posted": "2026-12-04",
+      "scraped_at": "2026-12-05T17:44:26.958371",
+      "description": "",
+      "type": "Outside Bangladesh Visa Sponsorship",
+      "easy_apply": false,
+      "match_score": 65,
+      "match_reasons": [
+        "Job title / description matches Software QA & Automation domain",
+        "Mid-level position matches your profile"
+      ],
+      "missing_skills": [
+        "Cypress"
+      ],
+      "nice_to_have_present": [],
+      "recommendation": "APPLY",
+      "recommendation_reason": "Title and skill matching (deterministic fallback)",
+      "seniority_match": true,
+      "remote_type": "not_specified",
+      "job_domain": "software_qa",
+      "domain_confidence": 85,
+      "domain_reason": "Title matches Software QA: automation test engineer",
+      "scored_by": "title_fallback"
+    },
+    {
+      "id": "sr-software-engineer-test-sdet-paze-at-early-warning-4498831268",
+      "title": "Sr. Software Engineer - Test (SDET), Paze",
+      "company": "Early Warning",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/sr-software-engineer-test-sdet-paze-at-early-warning-4498831268",
+      "source": "linkedin",
+      "category": "sponsorship_worldwide",
+      "sponsorship": true,
+      "date_posted": "2026-12-04",
+      "scraped_at": "2026-12-05T17:44:27.016461",
+      "description": "",
+      "type": "Outside Bangladesh Visa Sponsorship",
+      "easy_apply": false,
+      "match_score": 65,
+      "match_reasons": [
+        "Job title / description matches Software QA & Automation domain",
+        "Mid-level position matches your profile"
+      ],
+      "missing_skills": [
+        "Cypress"
+      ],
+      "nice_to_have_present": [],
+      "recommendation": "APPLY",
+      "recommendation_reason": "Title and skill matching (deterministic fallback)",
+      "seniority_match": true,
+      "remote_type": "not_specified",
+      "job_domain": "software_qa",
+      "domain_confidence": 85,
+      "domain_reason": "Title matches Software QA: sdet",
+      "scored_by": "title_fallback"
+    },
+    {
+      "id": "software-system-test-engineer-at-arm-4436023713",
+      "title": "Software/System Test Engineer",
+      "company": "Arm",
+      "location": "Budapest, Budapest, Hungary",
+      "url": "https://hu.linkedin.com/jobs/view/software-system-test-engineer-at-arm-4436023713",
+      "source": "linkedin",
+      "category": "sponsorship_worldwide",
+      "sponsorship": true,
+      "date_posted": "2026-12-04",
+      "scraped_at": "2026-12-05T17:44:52.487145",
+      "description": "",
+      "type": "Outside Bangladesh Visa Sponsorship",
+      "easy_apply": false,
+      "match_score": 65,
+      "match_reasons": [
+        "Job title / description matches Software QA & Automation domain",
+        "Mid-level position matches your profile"
       ],
       "missing_skills": [
         "Cypress"
@@ -667,80 +625,120 @@
       "scored_by": "title_fallback"
     },
     {
-      "id": "senior-quality-assurance-engineer-at-world-wide-technology-4464580335",
-      "title": "Senior Quality Assurance Engineer",
-      "company": "World Wide Technology",
-      "location": "Maryland Heights, MO",
-      "url": "https://www.linkedin.com/jobs/view/senior-quality-assurance-engineer-at-world-wide-technology-4464580335",
-      "source": "linkedin",
-      "category": "remote_worldwide",
-      "sponsorship": false,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:03:41.787830",
-      "description": "",
-      "type": "Remote Worldwide",
-      "easy_apply": false,
-      "match_score": 35,
-      "match_reasons": [
-        "Generic QA title (unconfirmed software testing domain)",
-        "Seniority level matches your 13+ years experience"
-      ],
-      "missing_skills": [
-        "Cypress"
-      ],
-      "nice_to_have_present": [],
-      "recommendation": "MAYBE",
-      "recommendation_reason": "Title and skill matching (deterministic fallback)",
-      "seniority_match": true,
-      "remote_type": "not_specified",
-      "job_domain": "unknown",
-      "domain_confidence": 50,
-      "domain_reason": "Generic QA title without distinct software or manufacturing signals",
-      "scored_by": "title_fallback"
-    },
-    {
-      "id": "remote-senior-software-engineer-quality-engineering-at-arrivia-4497357139",
-      "title": "Remote - Senior Software Engineer, Quality Engineering",
-      "company": "arrivia",
-      "location": "Scottsdale, AZ",
-      "url": "https://www.linkedin.com/jobs/view/remote-senior-software-engineer-quality-engineering-at-arrivia-4497357139",
-      "source": "linkedin",
-      "category": "remote_worldwide",
-      "sponsorship": false,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:03:55.096028",
-      "description": "",
-      "type": "Remote Worldwide",
-      "easy_apply": false,
-      "match_score": 35,
-      "match_reasons": [
-        "Generic QA title (unconfirmed software testing domain)",
-        "Seniority level matches your 13+ years experience"
-      ],
-      "missing_skills": [
-        "Cypress"
-      ],
-      "nice_to_have_present": [],
-      "recommendation": "MAYBE",
-      "recommendation_reason": "Title and skill matching (deterministic fallback)",
-      "seniority_match": true,
-      "remote_type": "not_specified",
-      "job_domain": "unknown",
-      "domain_confidence": 50,
-      "domain_reason": "Generic QA title without distinct software or manufacturing signals",
-      "scored_by": "title_fallback"
-    },
-    {
-      "id": "lead-quality-assurance-engineer-at-bybit-eu-4497186394",
-      "title": "Lead Quality Assurance Engineer",
-      "company": "Bybit EU",
-      "location": "Vienna, Austria",
-      "url": "https://at.linkedin.com/jobs/view/lead-quality-assurance-engineer-at-bybit-eu-4497186394",
+      "id": "test-automation-engineer-at-onespan-4462530291",
+      "title": "Test Automation Engineer",
+      "company": "OneSpan",
+      "location": "Erembodegem, Flemish Region, Belgium",
+      "url": "https://be.linkedin.com/jobs/view/test-automation-engineer-at-onespan-4462530291",
       "source": "linkedin",
       "category": "sponsorship_worldwide",
       "sponsorship": true,
-      "date_posted": "2026-12-03",
-      "scraped_at": "2026-12-04T10:06:20.609461",
+      "date_posted": "2026-12-05",
+      "scraped_at": "2026-12-05T17:44:52.744665",
+      "description": "",
+      "type": "Outside Bangladesh Visa Sponsorship",
+      "easy_apply": false,
+      "match_score": 65,
+      "match_reasons": [
+        "Job title / description matches Software QA & Automation domain",
+        "Mid-level position matches your profile"
+      ],
+      "missing_skills": [
+        "Cypress"
+      ],
+      "nice_to_have_present": [],
+      "recommendation": "APPLY",
+      "recommendation_reason": "Title and skill matching (deterministic fallback)",
+      "seniority_match": true,
+      "remote_type": "not_specified",
+      "job_domain": "software_qa",
+      "domain_confidence": 95,
+      "domain_reason": "Title matches Software QA: test automation engineer · Software tech stack: test automation",
+      "scored_by": "title_fallback"
+    },
+    {
+      "id": "arbeitnow_e8cb91904640",
+      "title": "Senior Test Automation Engineer - Playwright",
+      "company": "Coopers Group AG",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-test-automation-engineer-playwright-zurich-441999",
+      "description": "................ Für unseren Kunden aus der Versicherungsbranche in Zürich, suchen wir eine:n erfahrene:n und aufgeschlossene:n Senior Test Automation Engineer - Playwright . In dieser Rolle übernimmst du eine zentrale Funktion bei der Sicherstellung der Softwarequalität über den gesamten Entwicklungsprozess hinweg. Durch den Aufbau und die Weiterentwicklung moderner Testautomatisierungslösungen sorgst du dafür, dass Webanwendungen, APIs und Integrationen zuverlässig funktionieren und eine erstklassige User Experience gewährleistet ist. Deine Aufgaben: Weiterentwicklung und Betrieb der Testautomatisierungsinfrastruktur für Frontend-, API- und Integrations-Tests Konzeption, Implementierung und Wartung automatisierter End-to-End-Tests zur Sicherstellung einer hohen Softwarequalität Durchführung und Weiterentwicklung von API-Tests zur Validierung von Backend-Services und Schnittstellen Integration automatisierter Tests in bestehende CI/CD-Pipelines sowie Optimierung der Testprozesse Analyse, Dokumentation und Nachverfolgung von Fehlern sowie Unterstützung bei der Ursachenanalyse gemeinsam mit den Entwicklungsteams Aktive Mitgestaltung und Weiterentwicklung der Teststrategie, Testarchitektur und Qualitätssicherungsprozesse Enge Zusammenarbeit mit agilen Entwicklungs-, Produkt- und Architekturteams zur kontinuierlichen Verbesserung der Softwarequalität Dein Profil: Abgeschlossenes Studium der (Wirtschafts-)Informatik oder eine vergleichbare technische Ausbildung Mindestens 5 Jahre Erfahrung im Bereich Testautomatisierung und Software Quality Assurance Fundierte Kenntnisse in Playwright , Java , REST und GraphQL Erfahrung mit modernen Webtechnologien, insbesondere Angular und TypeScript Praktische Erfahrung mit CI/CD-Pipelines und Build-Tools wie Jenkins und Gradle Strukturierte und analytische Arbeitsweise mit ausgeprägtem Qualitätsbewusstsein Erfahrung in agilen Entwicklungsumgebungen und Freude an der teamübergreifenden Zusammenarbeit Hohe Eigenverantwortung, Qualitätsorientierung und der Anspruch, nachhaltige und zuverlässige Testlösungen zu schaffen Fliessende Deutsch- und sehr gute Englischkenntnisse Find more English Speaking Jobs in Switzerland on Arbeitnow",
+      "source": "arbeitnow",
+      "category": "remote_worldwide",
+      "type": "Remote Worldwide",
+      "sponsorship": false,
+      "date_posted": "2026-12-05",
+      "scraped_at": "2026-12-05T17:40:38.623050",
+      "match_score": 52,
+      "match_reasons": [
+        "Excellent technical match with Playwright, TypeScript, Java, and REST API automation",
+        "Candidate's 13 years of experience aligns well with the Senior-level requirements (5+ years requested)",
+        "Strong background in CI/CD pipeline integration and test strategy design"
+      ],
+      "missing_skills": [
+        "GraphQL",
+        "Jenkins",
+        "Gradle",
+        "Fluent German language proficiency"
+      ],
+      "nice_to_have_present": [
+        "TypeScript",
+        "Java",
+        "GitHub Actions / CI/CD",
+        "Agile Scrum"
+      ],
+      "recommendation": "CONSIDER",
+      "recommendation_reason": "Outstanding technical and seniority alignment with Playwright and API automation, but the position is based in Zürich, Switzerland, requires fluent German, and does not offer worldwide remote flexibility.",
+      "seniority_match": true,
+      "remote_type": "on_site",
+      "job_domain": "software_qa",
+      "domain_confidence": 100,
+      "domain_reason": "The role is explicitly for a Senior Test Automation Engineer focusing on Playwright, API testing, end-to-end automation, and CI/CD integration.",
+      "scored_by": "gemini"
+    },
+    {
+      "id": "senior-quality-assurance-engineer-automation-remote-usa-at-icf-4497598337",
+      "title": "Senior Quality Assurance Engineer (Automation) - Remote USA",
+      "company": "ICF",
+      "location": "Reston, VA",
+      "url": "https://www.linkedin.com/jobs/view/senior-quality-assurance-engineer-automation-remote-usa-at-icf-4497598337",
+      "source": "linkedin",
+      "category": "remote_worldwide",
+      "sponsorship": false,
+      "date_posted": "2026-12-05",
+      "scraped_at": "2026-12-05T17:42:12.850614",
+      "description": "",
+      "type": "Remote Worldwide",
+      "easy_apply": false,
+      "match_score": 35,
+      "match_reasons": [
+        "Generic QA title (unconfirmed software testing domain)",
+        "Seniority level matches your 13+ years experience"
+      ],
+      "missing_skills": [
+        "Cypress"
+      ],
+      "nice_to_have_present": [],
+      "recommendation": "MAYBE",
+      "recommendation_reason": "Title and skill matching (deterministic fallback)",
+      "seniority_match": true,
+      "remote_type": "not_specified",
+      "job_domain": "unknown",
+      "domain_confidence": 50,
+      "domain_reason": "Generic QA title without distinct software or manufacturing signals",
+      "scored_by": "title_fallback"
+    },
+    {
+      "id": "principal-quality-assurance-architect-at-qorali-4496124061",
+      "title": "Principal: Quality Assurance Architect",
+      "company": "Qorali",
+      "location": "Chicago, IL",
+      "url": "https://www.linkedin.com/jobs/view/principal-quality-assurance-architect-at-qorali-4496124061",
+      "source": "linkedin",
+      "category": "sponsorship_worldwide",
+      "sponsorship": true,
+      "date_posted": "2026-12-04",
+      "scraped_at": "2026-12-05T17:44:26.620535",
       "description": "",
       "type": "Outside Bangladesh Visa Sponsorship",
       "easy_apply": false,
@@ -767,62 +765,55 @@
     "critical_skills_to_learn": [
       {
         "skill": "Cypress",
-        "reason": "Appeared in 17 target job descriptions. Given your strong foundation in TypeScript and Playwright, learning Cypress will require minimal effort while opening up a major segment of modern frontend automation roles.",
-        "learning_time": "1-2 weeks",
+        "reason": "Frequently requested modern JavaScript E2E automation framework. Observed in 21 matched job(s).",
+        "learning_time": "2-4 weeks",
         "resources": [
-          "https://docs.cypress.io/",
-          "https://learn.cypress.io/"
+          "https://www.cypress.io/"
         ]
       },
       {
-        "skill": "SQL & Database Testing",
-        "reason": "Backend data validation and end-to-end data integrity verification are fundamental expectations for a senior QA engineer with 13 years of experience.",
-        "learning_time": "1-2 weeks",
+        "skill": "Docker",
+        "reason": "Useful for containerized CI/CD test execution.",
+        "learning_time": "2-3 days",
         "resources": [
-          "https://mode.com/sql-tutorial/",
-          "https://dev.mysql.com/doc/"
+          "https://docs.docker.com/"
         ]
       },
       {
-        "skill": "Autonomous QA Agents & Self-Healing Frameworks",
-        "reason": "Emerging demand in senior roles involves integrating agentic AI workflows and self-healing mechanisms (such as Healenium or Playwright AI integrations) to reduce test maintenance overhead.",
-        "learning_time": "2-3 weeks",
+        "skill": "API Contract Testing",
+        "reason": "Useful for API-first and microservice testing.",
+        "learning_time": "1 week",
         "resources": [
-          "https://healenium.io/",
-          "https://github.com/microsoft/playwright"
+          "https://docs.pact.io/"
         ]
       }
     ],
     "trending_in_qa": [
-      "Agentic AI workflows for automated test creation and triage",
-      "Self-healing automation frameworks",
-      "Contract testing (e.g., Pact)",
-      "Shift-right testing and observability (OpenTelemetry, Datadog)"
+      "AI-powered testing",
+      "Shift-left testing",
+      "API contract testing",
+      "AI-assisted test generation"
     ],
     "certifications_recommended": [
       {
-        "cert": "AWS Certified Solutions Architect – Associate",
-        "reason": "At the 13-year senior mark, deep cloud infrastructure knowledge validates your ability to architect scalable automation grids and test environments in the cloud.",
-        "url": "https://aws.amazon.com/certification/certified-solutions-architect-associate/"
-      },
-      {
-        "cert": "ISTQB Certified Tester Advanced Level - Test Automation Engineering (CTAL-TAE)",
-        "reason": "Demonstrates recognized mastery in designing and maintaining enterprise-grade test automation architectures.",
-        "url": "https://www.istqb.org/certifications/test-automation-engineering"
+        "cert": "ISTQB Advanced Test Automation Engineer",
+        "reason": "Relevant for senior automation and test architecture roles.",
+        "url": "https://www.istqb.org/"
       }
     ],
     "quick_wins": [
-      "Build a small Cypress + TypeScript showcase repo comparing Cypress architecture with your existing Playwright knowledge to quickly demonstrate versatility.",
-      "Add explicit database verification examples (e.g., executing MySQL queries to validate API/E2E state changes) into your portfolio or GitHub profile.",
-      "Highlight experience in test flakiness mitigation and self-healing concepts in your resume summary to address modern automated test maintenance concerns."
+      "Strengthen Playwright with TypeScript",
+      "Build GitHub Actions CI/CD test pipelines",
+      "Add Docker basics to test execution",
+      "Create one k6 performance-testing project"
     ],
-    "career_advice": "With 13 years of experience and deep expertise across Playwright, Selenium, Appium, and K6, you are operating at the threshold of QA Architect or Staff QA Engineer. Closing the gap on Cypress is an easy, immediate win because your TypeScript and Playwright background makes it a trivial transition. Focus your personal brand on automation architecture, tooling evaluations, and introducing AI-driven efficiency into enterprise testing lifecycles."
+    "career_advice": "With 13 years of QA experience and existing Playwright, Selenium, TypeScript, API testing, K6 and CI/CD skills, focus on senior-level automation architecture, AI-assisted testing, performance engineering and modern test frameworks."
   },
   "stats": {
     "excellent": 2,
-    "good": 16,
-    "remote_worldwide": 7,
+    "good": 18,
+    "remote_worldwide": 11,
     "bangladesh_remote": 0,
-    "sponsorship": 16
+    "sponsorship": 12
   }
 }
